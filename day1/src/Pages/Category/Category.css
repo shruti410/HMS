@@ -1,0 +1,104 @@
+.heading {
+  background-color: #008cff0b;
+  padding: 20px;
+  padding-bottom: 50px;
+  margin-top: 80px;
+}
+
+.heading h1 {
+  text-align: center;
+  margin: 40px 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #012348;
+}
+
+/* Flexbox-based card container */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem;
+  justify-content: center;
+  padding: 0 1rem;
+}
+
+/* Card styles */
+.card {
+  flex: 0 1 calc(50% - 2rem);
+  max-width: 200px;
+  min-width: 200px;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.13);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-img,
+.card-placeholder {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: #f0f0f0;
+}
+
+.card-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+}
+
+/* Text */
+.card-title {
+  margin: 15px 0 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.card-desc {
+  font-size: 1rem;
+  color: #3b3b3b;
+}
+
+/* Button */
+.btn {
+  margin-top: 5px;
+}
+
+.see-more-btn {
+  padding: 6px 12px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+  text-decoration: none; /* 🔥 Removes underline */
+  display: inline-block;
+}
+
+.see-more-btn:hover {
+  background-color: #0056b3;
+}
+
+/* 📱 Responsive Breakpoints */
+@media (min-width: 600px) {
+  .card {
+    flex: 0 1 calc(33.33% - 2rem);
+  }
+}
+
+@media (min-width: 900px) {
+  .card {
+    flex: 0 1 calc(25% - 2rem);
+  }
+}

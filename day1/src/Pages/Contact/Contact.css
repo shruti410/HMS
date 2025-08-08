@@ -1,0 +1,32 @@
+.contact-container {
+  display: flex;
+  flex-direction: row;
+  padding: 20px 20px;
+  justify-content: center;
+  margin-top: 35px;
+  margin-bottom: 35px;
+}
+
+.contact-info {
+  background-color: #ffffff;
+  padding: 20px;
+  width: 30rem;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.204);
+}
+
+.contact-info h1 {
+  margin-bottom: 15px;
+  color: #003366;
+  margin-left: 10px;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.map-container {
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.204);
+  overflow: hidden;
+}

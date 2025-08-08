@@ -1,0 +1,165 @@
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #f4f7fa;
+    /* margin-left: 450px; */
+}
+
+.update-form {
+    width: 100%;
+    max-width: 95vw;
+    background-color: #ffffff;
+    padding: 1.2rem 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.update-form h2 {
+    font-weight: 500;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.form-left {
+    flex: 2;
+}
+
+.form-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.schedule-entry {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.schedule-entry select,
+.schedule-entry input {
+    flex: 1;
+}
+
+.add-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 0.6rem;
+    font-size: 1rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+    background-color: #218838;
+}
+
+.photo-box {
+    text-align: center;
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 1rem;
+    width: 100%;
+    max-width: 200px;
+}
+
+.photo-box img {
+    width: 100%;
+    max-width: 150px;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.upload-btn {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.upload-btn:hover {
+    background-color: #5146e1;
+}
+
+
+@media (max-width: 768px) {
+    .form-content {
+        flex-direction: column;
+    }
+
+    .form-right {
+        align-items: center;
+    }
+
+    .photo-box img {
+        max-width: 120px;
+    }
+}

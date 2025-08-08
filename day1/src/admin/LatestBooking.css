@@ -1,0 +1,49 @@
+.content {
+  margin-left: 260px;
+  padding: 30px;
+}
+
+.booking-card {
+  background: #ffffff;
+  border-left: 5px solid #2196f3;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.booking-card p {
+  margin: 5px 0;
+}
+
+button.join {
+  background-color: #4caf50;
+  padding: 8px 14px;
+  color: #fff;
+  border: none;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+button.cancel {
+  background-color: #e53935;
+  padding: 8px 14px;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+@media screen and (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .booking-card {
+    font-size: 14px;
+  }
+}

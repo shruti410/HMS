@@ -1,0 +1,53 @@
+.doctor-list-container {
+  padding: 40px;
+  background-color: #f4f7fa;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.doctor-list-title {
+  font-size: 26px;
+  color: #03487d;
+  margin-bottom: 30px;
+}
+
+.doctor-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.doctor-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: transform 0.2s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3498db;
+}
+
+.doctor-info h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.doctor-info p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}

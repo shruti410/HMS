@@ -1,0 +1,188 @@
+:root {
+  --bg-body: #f7f8fa;
+  --card-bg: #ffffff;
+  --card-border: #e1e5eb;
+  --card-radius: 14px;
+  --card-shadow: rgba(0, 0, 0, 0.08);
+  --accent-color: #007bff;
+  --text-primary: #333;
+  --text-secondary: #555;
+  --overlay-bg: rgba(0, 0, 0, 0.35);
+  --status-confirmed: #28a745;
+  --status-pending: #ffc107;
+  --status-cancelled: #dc3545;
+  --transition-speed: 0.2s;
+}
+
+body {
+  background: var(--bg-body);
+  font-family: sans-serif;
+  color: var(--text-primary);
+}
+
+/* Grid layout adapts card count to screen width */
+.appointments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Card styling */
+.appointment-card {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 4px 15px var(--card-shadow);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+.appointment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px var(--card-shadow);
+}
+
+/* Core info */
+.appointment-date {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.appointment-info {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+.appointment-status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.status-confirmed { background: var(--status-confirmed); color: #fff; }
+.status-pending   { background: var(--status-pending); color: #212529; }
+.status-cancelled { background: var(--status-cancelled); color: #fff; }
+
+.appointments-list h3{
+    
+    margin-top: 20px;
+    margin-left: 30px;
+}
+/* View Details toggle */
+.details-toggle {
+  background: none;
+  border: none;
+  color: var(--accent-color);
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 14px;
+  align-self: flex-start;
+}
+.details-toggle:hover {
+  text-decoration: underline;
+}
+
+/* Collapsible booking detail area */
+.booking-details {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.3s ease;
+}
+.booking-details.open {
+  max-height: 240px;
+}
+.booking-details-content {
+  margin-top: 14px;
+  border-top: 1px solid var(--card-border);
+  padding-top: 12px;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+/* Cancel Booking button */
+.btn-cancel {
+  margin-top: 16px;
+  align-self: flex-start;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  border: 1px solid var(--status-cancelled);
+  background: transparent;
+  color: var(--status-cancelled);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background var(--transition-speed);
+}
+.btn-cancel:hover {
+  background: rgba(220, 53, 69, 0.1);
+}
+
+/* Modal backdrop and box */
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: var(--overlay-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal {
+  background: var(--card-bg);
+  padding: 26px;
+  border-radius: var(--card-radius);
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 6px 20px var(--card-shadow);
+  text-align: center;
+}
+.modal h4 {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+}
+.modal p {
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+.modal-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+.btn-primary, .btn-secondary {
+  flex: 1;
+  padding: 11px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-secondary {
+  background: #f5f5f5;
+  color: var(--text-secondary);
+  border: none;
+}
+.btn-secondary:hover {
+  background: #e0e0e0;
+}
+.btn-primary {
+  background: var(--status-cancelled);
+  color: #fff;
+  border: none;
+}
+.btn-primary:hover {
+  background: #c82333;
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+  .appointment-date { font-size: 1.1rem; }
+  .appointment-info { font-size: 0.9rem; }
+  .btn-cancel, .details-toggle { font-size: 0.9rem; }
+}
