@@ -1,7 +1,8 @@
 const express = require('express');
 const router = express.Router();
-const { addNurse } = require('../controllers/nurseController');
+const { registerNurse, loginNurse } = require('../controllers/nurseController');
 
-router.post('/add', addNurse); // Add nurse via admin
+router.post('/register', registerNurse);
+router.post('/login', loginNurse);
 
 module.exports = router;

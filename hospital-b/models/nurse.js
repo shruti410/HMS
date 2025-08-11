@@ -1,14 +1,17 @@
 const mongoose = require('mongoose');
-const bcrypt = require('bcrypt');
+const bcrypt = require('bcryptjs');
 
 const nurseSchema = new mongoose.Schema({
   name: { type: String, required: true },
-  email: { type: String, required: true, unique: true },
-  ward: { type: String },
-  password: { type: String, required: true }
-});
+  email: { type: String, unique: true, required: true },
+  password: { type: String, required: true },
+  phone: String,
+  gender: String,
+  qualification: String,
+  experience: Number
+}, { timestamps: true });
 
-nurseSchema.pre('save', async function (next) {
+nurseSchema.pre('save', async function(next) {
   if (!this.isModified('password')) return next();
   this.password = await bcrypt.hash(this.password, 10);
   next();

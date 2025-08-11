@@ -1,10 +1,11 @@
-// models/patient.js
 const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
 
 const patientSchema = new mongoose.Schema({
   name: String,
   email: { type: String, unique: true },
+  age: Number,
+  gender: String,
   password: String,
 });
 
@@ -15,8 +16,5 @@ patientSchema.pre('save', async function (next) {
   next();
 });
 
-patientSchema.methods.matchPassword = async function (enteredPassword) {
-  return await bcrypt.compare(enteredPassword, this.password);
-};
 
 module.exports = mongoose.model('Patient', patientSchema);
